@@ -1,4 +1,4 @@
-# Smart Resume Builder
+# Smart Resume Builder & Management System
 
 Smart Resume Builder is a full-stack web application designed to help students create professional resumes and provide an Admin / Recruiter Panel for managing student and recruitment-related information.
 
