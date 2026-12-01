@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#334155"/>
+    </marker>
+    <filter id="shadow" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.15"/>
+    </filter>
+    <style>
+      .title{font:700 34px Arial, sans-serif; fill:#111827}
+      .label{font:700 19px Arial, sans-serif; fill:#111827}
+      .text{font:400 15px Arial, sans-serif; fill:#475569}
+      .line{stroke:#334155; stroke-width:3; fill:none; marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1400" height="900" fill="#f8fafc"/>
+  <text x="700" y="62" text-anchor="middle" class="title">Admin Filtering and Candidate Ranking Flow</text>
+
+  <g filter="url(#shadow)">
+    <rect x="85" y="130" width="245" height="100" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="208" y="170" text-anchor="middle" class="label">Admin Login</text>
+    <text x="208" y="198" text-anchor="middle" class="text">Recruiter enters system</text>
+
+    <rect x="420" y="130" width="245" height="100" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+    <text x="543" y="170" text-anchor="middle" class="label">Student List</text>
+    <text x="543" y="198" text-anchor="middle" class="text">Shows resume-saved users</text>
+
+    <rect x="755" y="130" width="245" height="100" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="878" y="170" text-anchor="middle" class="label">Apply Filters</text>
+    <text x="878" y="198" text-anchor="middle" class="text">Skill, branch, CGPA</text>
+
+    <rect x="1090" y="130" width="245" height="100" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+    <text x="1213" y="170" text-anchor="middle" class="label">MongoDB Query</text>
+    <text x="1213" y="198" text-anchor="middle" class="text">Fetch matching students</text>
+
+    <rect x="245" y="360" width="270" height="110" rx="18" fill="#fce7f3" stroke="#db2777" stroke-width="3"/>
+    <text x="380" y="400" text-anchor="middle" class="label">Create Job</text>
+    <text x="380" y="428" text-anchor="middle" class="text">Required skills and</text>
+    <text x="380" y="450" text-anchor="middle" class="text">minimum CGPA</text>
+
+    <rect x="595" y="360" width="270" height="110" rx="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+    <text x="730" y="400" text-anchor="middle" class="label">Ranking Service</text>
+    <text x="730" y="428" text-anchor="middle" class="text">Compares job criteria</text>
+    <text x="730" y="450" text-anchor="middle" class="text">with student data</text>
+
+    <rect x="945" y="360" width="270" height="110" rx="18" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+    <text x="1080" y="400" text-anchor="middle" class="label">Score Calculation</text>
+    <text x="1080" y="428" text-anchor="middle" class="text">Skill match plus</text>
+    <text x="1080" y="450" text-anchor="middle" class="text">CGPA eligibility</text>
+
+    <rect x="405" y="620" width="270" height="110" rx="18" fill="#ffedd5" stroke="#ea580c" stroke-width="3"/>
+    <text x="540" y="660" text-anchor="middle" class="label">Sort Candidates</text>
+    <text x="540" y="688" text-anchor="middle" class="text">Highest match score</text>
+    <text x="540" y="710" text-anchor="middle" class="text">shown first</text>
+
+    <rect x="765" y="620" width="270" height="110" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+    <text x="900" y="660" text-anchor="middle" class="label">Ranked Result</text>
+    <text x="900" y="688" text-anchor="middle" class="text">Admin sees best</text>
+    <text x="900" y="710" text-anchor="middle" class="text">candidates for job</text>
+  </g>
+
+  <path d="M330 180 H420" class="line"/>
+  <path d="M665 180 H755" class="line"/>
+  <path d="M1000 180 H1090" class="line"/>
+  <path d="M1213 230 C1213 305 380 290 380 360" class="line"/>
+  <path d="M515 415 H595" class="line"/>
+  <path d="M865 415 H945" class="line"/>
+  <path d="M1080 470 C1080 565 540 545 540 620" class="line"/>
+  <path d="M675 675 H765" class="line"/>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <filter id="shadow" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .title{font:700 34px Arial, sans-serif; fill:#111827}
+      .module{font:700 21px Arial, sans-serif; fill:#111827}
+      .item{font:400 16px Arial, sans-serif; fill:#334155}
+      .line{stroke:#94a3b8; stroke-width:3; fill:none}
+    </style>
+  </defs>
+  <rect width="1400" height="900" fill="#f8fafc"/>
+  <text x="700" y="62" text-anchor="middle" class="title">Smart Resume Builder - Module Diagram</text>
+
+  <rect x="510" y="110" width="380" height="90" rx="22" fill="#1d4ed8" filter="url(#shadow)"/>
+  <text x="700" y="165" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#ffffff">Smart Resume Builder</text>
+
+  <path d="M700 200 V255" class="line"/>
+  <path d="M180 255 H1220" class="line"/>
+  <path d="M180 255 V310" class="line"/>
+  <path d="M440 255 V310" class="line"/>
+  <path d="M700 255 V310" class="line"/>
+  <path d="M960 255 V310" class="line"/>
+  <path d="M1220 255 V310" class="line"/>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="310" width="220" height="360" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="180" y="355" text-anchor="middle" class="module">Student Module</text>
+    <text x="180" y="410" text-anchor="middle" class="item">Registration/Login</text>
+    <text x="180" y="450" text-anchor="middle" class="item">Profile Management</text>
+    <text x="180" y="490" text-anchor="middle" class="item">Resume Builder</text>
+    <text x="180" y="530" text-anchor="middle" class="item">Resume Preview</text>
+    <text x="180" y="570" text-anchor="middle" class="item">PDF Download</text>
+    <text x="180" y="610" text-anchor="middle" class="item">Self Introduction</text>
+
+    <rect x="330" y="310" width="220" height="360" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+    <text x="440" y="355" text-anchor="middle" class="module">Admin Module</text>
+    <text x="440" y="410" text-anchor="middle" class="item">Dashboard</text>
+    <text x="440" y="450" text-anchor="middle" class="item">Student Filtering</text>
+    <text x="440" y="490" text-anchor="middle" class="item">Create Job</text>
+    <text x="440" y="530" text-anchor="middle" class="item">Rank Students</text>
+    <text x="440" y="570" text-anchor="middle" class="item">Candidate View</text>
+
+    <rect x="590" y="310" width="220" height="360" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="700" y="355" text-anchor="middle" class="module">Backend Module</text>
+    <text x="700" y="410" text-anchor="middle" class="item">Spring Boot APIs</text>
+    <text x="700" y="450" text-anchor="middle" class="item">JWT Authentication</text>
+    <text x="700" y="490" text-anchor="middle" class="item">Student APIs</text>
+    <text x="700" y="530" text-anchor="middle" class="item">Admin APIs</text>
+    <text x="700" y="570" text-anchor="middle" class="item">Job APIs</text>
+    <text x="700" y="610" text-anchor="middle" class="item">Ranking Logic</text>
+
+    <rect x="850" y="310" width="220" height="360" rx="18" fill="#fce7f3" stroke="#db2777" stroke-width="3"/>
+    <text x="960" y="355" text-anchor="middle" class="module">AI Service Module</text>
+    <text x="960" y="410" text-anchor="middle" class="item">FastAPI</text>
+    <text x="960" y="450" text-anchor="middle" class="item">Resume Generator</text>
+    <text x="960" y="490" text-anchor="middle" class="item">Jinja2 Templates</text>
+    <text x="960" y="530" text-anchor="middle" class="item">WeasyPrint PDF</text>
+    <text x="960" y="570" text-anchor="middle" class="item">Intro Generator</text>
+    <text x="960" y="610" text-anchor="middle" class="item">ATS Score</text>
+
+    <rect x="1110" y="310" width="220" height="360" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+    <text x="1220" y="355" text-anchor="middle" class="module">Database Module</text>
+    <text x="1220" y="410" text-anchor="middle" class="item">MongoDB Atlas</text>
+    <text x="1220" y="450" text-anchor="middle" class="item">Students</text>
+    <text x="1220" y="490" text-anchor="middle" class="item">Admins</text>
+    <text x="1220" y="530" text-anchor="middle" class="item">Jobs</text>
+    <text x="1220" y="570" text-anchor="middle" class="item">Resume Data</text>
+  </g>
+
+  <rect x="170" y="740" width="1060" height="72" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="700" y="784" text-anchor="middle" font-family="Arial" font-size="18" fill="#334155">Frontend communicates with Spring Boot for database operations and with FastAPI for resume, intro, and ATS generation.</text>
+</svg>

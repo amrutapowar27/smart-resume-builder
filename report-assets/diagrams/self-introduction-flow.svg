@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#334155"/>
+    </marker>
+    <filter id="shadow" x="-12%" y="-12%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .title{font:700 34px Arial, sans-serif; fill:#111827}
+      .label{font:700 19px Arial, sans-serif; fill:#111827}
+      .text{font:400 15px Arial, sans-serif; fill:#475569}
+      .line{stroke:#334155; stroke-width:3; fill:none; marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1400" height="860" fill="#f8fafc"/>
+  <text x="700" y="62" text-anchor="middle" class="title">Self Introduction Generation Flow</text>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="145" width="250" height="105" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="195" y="185" text-anchor="middle" class="label">Student Data</text>
+    <text x="195" y="213" text-anchor="middle" class="text">Name, education, skills,</text>
+    <text x="195" y="235" text-anchor="middle" class="text">projects, experience</text>
+
+    <rect x="410" y="145" width="250" height="105" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+    <text x="535" y="185" text-anchor="middle" class="label">FastAPI Endpoint</text>
+    <text x="535" y="213" text-anchor="middle" class="text">POST /generate-intro</text>
+    <text x="535" y="235" text-anchor="middle" class="text">Receives JSON data</text>
+
+    <rect x="750" y="145" width="250" height="105" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="875" y="185" text-anchor="middle" class="label">Normalize Data</text>
+    <text x="875" y="213" text-anchor="middle" class="text">Converts fields into</text>
+    <text x="875" y="235" text-anchor="middle" class="text">standard format</text>
+
+    <rect x="1085" y="145" width="250" height="105" rx="18" fill="#fce7f3" stroke="#db2777" stroke-width="3"/>
+    <text x="1210" y="185" text-anchor="middle" class="label">Select Key Info</text>
+    <text x="1210" y="213" text-anchor="middle" class="text">Top skills, one project,</text>
+    <text x="1210" y="235" text-anchor="middle" class="text">one experience</text>
+
+    <rect x="155" y="390" width="240" height="105" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+    <text x="275" y="430" text-anchor="middle" class="label">About Paragraph</text>
+    <text x="275" y="458" text-anchor="middle" class="text">Identity, degree, CGPA,</text>
+    <text x="275" y="480" text-anchor="middle" class="text">summary and strengths</text>
+
+    <rect x="455" y="390" width="240" height="105" rx="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+    <text x="575" y="430" text-anchor="middle" class="label">Project Summary</text>
+    <text x="575" y="458" text-anchor="middle" class="text">Summarizes one</text>
+    <text x="575" y="480" text-anchor="middle" class="text">important project</text>
+
+    <rect x="755" y="390" width="240" height="105" rx="18" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/>
+    <text x="875" y="430" text-anchor="middle" class="label">Experience Summary</text>
+    <text x="875" y="458" text-anchor="middle" class="text">Mentions one role</text>
+    <text x="875" y="480" text-anchor="middle" class="text">or fresher statement</text>
+
+    <rect x="1055" y="390" width="240" height="105" rx="18" fill="#ffedd5" stroke="#ea580c" stroke-width="3"/>
+    <text x="1175" y="430" text-anchor="middle" class="label">Closing Statement</text>
+    <text x="1175" y="458" text-anchor="middle" class="text">Goal, certifications,</text>
+    <text x="1175" y="480" text-anchor="middle" class="text">opportunity statement</text>
+
+    <rect x="430" y="650" width="540" height="105" rx="22" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+    <text x="700" y="690" text-anchor="middle" class="label">Summarized Self Introduction</text>
+    <text x="700" y="718" text-anchor="middle" class="text">Generated as short, selective, interview-ready content</text>
+  </g>
+
+  <path d="M320 198 H410" class="line"/>
+  <path d="M660 198 H750" class="line"/>
+  <path d="M1000 198 H1085" class="line"/>
+  <path d="M1210 250 C1210 315 275 325 275 390" class="line"/>
+  <path d="M395 443 H455" class="line"/>
+  <path d="M695 443 H755" class="line"/>
+  <path d="M995 443 H1055" class="line"/>
+  <path d="M575 495 C575 570 700 575 700 650" class="line"/>
+  <path d="M875 495 C875 570 700 575 700 650" class="line"/>
+  <path d="M1175 495 C1175 600 970 600 970 680" class="line"/>
+</svg>

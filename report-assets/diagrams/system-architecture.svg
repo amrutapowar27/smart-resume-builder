@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#334155"/>
+    </marker>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .title{font:700 34px Arial, sans-serif; fill:#0f172a}
+      .subtitle{font:400 17px Arial, sans-serif; fill:#475569}
+      .box-title{font:700 22px Arial, sans-serif; fill:#0f172a}
+      .box-text{font:400 16px Arial, sans-serif; fill:#334155}
+      .lane{fill:#f8fafc; stroke:#dbeafe; stroke-width:2}
+      .line{stroke:#334155; stroke-width:3; fill:none; marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1400" height="820" fill="#f1f5f9"/>
+  <text x="700" y="58" text-anchor="middle" class="title">Smart Resume Builder - System Architecture</text>
+  <text x="700" y="88" text-anchor="middle" class="subtitle">React frontend, Spring Boot backend, MongoDB Atlas, and FastAPI AI service integration</text>
+
+  <rect x="60" y="130" width="1280" height="610" rx="28" class="lane"/>
+
+  <rect x="100" y="315" width="250" height="125" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3" filter="url(#shadow)"/>
+  <text x="225" y="362" text-anchor="middle" class="box-title">Users</text>
+  <text x="225" y="392" text-anchor="middle" class="box-text">Student</text>
+  <text x="225" y="418" text-anchor="middle" class="box-text">Admin / Recruiter</text>
+
+  <rect x="455" y="300" width="270" height="155" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3" filter="url(#shadow)"/>
+  <text x="590" y="348" text-anchor="middle" class="box-title">React Frontend</text>
+  <text x="590" y="380" text-anchor="middle" class="box-text">Vite Application</text>
+  <text x="590" y="407" text-anchor="middle" class="box-text">Forms, Preview, Dashboards</text>
+
+  <rect x="845" y="175" width="300" height="150" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3" filter="url(#shadow)"/>
+  <text x="995" y="225" text-anchor="middle" class="box-title">Spring Boot Backend</text>
+  <text x="995" y="258" text-anchor="middle" class="box-text">Auth, Student, Admin APIs</text>
+  <text x="995" y="286" text-anchor="middle" class="box-text">Jobs, Filtering, Ranking</text>
+
+  <rect x="845" y="475" width="300" height="160" rx="18" fill="#fce7f3" stroke="#db2777" stroke-width="3" filter="url(#shadow)"/>
+  <text x="995" y="522" text-anchor="middle" class="box-title">FastAPI AI Module</text>
+  <text x="995" y="554" text-anchor="middle" class="box-text">Resume Generator</text>
+  <text x="995" y="580" text-anchor="middle" class="box-text">Intro Generator, ATS Score</text>
+
+  <rect x="1175" y="182" width="130" height="435" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3" filter="url(#shadow)"/>
+  <text x="1240" y="250" text-anchor="middle" class="box-title">MongoDB</text>
+  <text x="1240" y="282" text-anchor="middle" class="box-title">Atlas</text>
+  <text x="1240" y="338" text-anchor="middle" class="box-text">students</text>
+  <text x="1240" y="370" text-anchor="middle" class="box-text">admins</text>
+  <text x="1240" y="402" text-anchor="middle" class="box-text">jobs</text>
+  <text x="1240" y="434" text-anchor="middle" class="box-text">resumes</text>
+
+  <rect x="850" y="675" width="135" height="52" rx="14" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="918" y="707" text-anchor="middle" class="box-text">Jinja2</text>
+  <rect x="1005" y="675" width="135" height="52" rx="14" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <text x="1073" y="707" text-anchor="middle" class="box-text">WeasyPrint</text>
+
+  <path d="M350 378 H455" class="line"/>
+  <path d="M725 335 C775 280 790 250 845 250" class="line"/>
+  <path d="M725 420 C790 462 805 555 845 555" class="line"/>
+  <path d="M1145 250 H1175" class="line"/>
+  <path d="M1145 555 C1180 555 1160 400 1175 400" class="line"/>
+  <path d="M995 635 V675" class="line"/>
+  <path d="M985 701 H1005" class="line"/>
+
+  <text x="775" y="258" class="subtitle">Profile, jobs, auth</text>
+  <text x="770" y="500" class="subtitle">Resume data</text>
+  <text x="1125" y="160" text-anchor="middle" class="subtitle">Stores and fetches data</text>
+</svg>
